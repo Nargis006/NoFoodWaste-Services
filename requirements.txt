@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+psycopg[binary]
+alembic  # migrations
+pydantic-settings  # config
+python-dotenv
+email-validator
+asyncpg
+passlib[bcrypt]
+python-jose[cryptography]
+argon2-cffi
+argon2-cffi-bindings
+requests
+python-multipart
